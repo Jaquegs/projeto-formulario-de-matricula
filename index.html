@@ -23,6 +23,41 @@
 
                 <h1>Formulário de Matricula</h1>
                 <p>Preencha os dados abaixo para matricular seu filho na escola de educação infantil Estrelas do Amanhã.</p>
+
+                <form method="post" action="#" enctype="multipart/form-data"> 
+                <!-- usar o enctype="multipart/form-data" para enviar arquivos (formulario com droparea) -->
+                    <fieldset class="chield-info">
+                        <legend>Informações da Criança</legend>
+                        <div class="input-wrapper">
+                            <label for="fullname">Nome Completo</label>
+                            <input type="text" id="fullname" name="fullname" placeholder="Qual o nome da criança?">
+                        </div>
+                        <div class="input-wrapper">
+                            <label for="birth">Data de Nascimento</label>
+                            <input type="date" id="birth" name="birth" lang="pt-br">
+                        </div>
+
+                        <div class="select-wrapper">
+                            <label for="gender">Sexo</label>
+                            <select name="gender" id="gender">
+                                <option value="male">Masculino</option>
+                                <option value="female">Feminino</option>
+                                <option value="na">Prefiro não responder</option>
+                            </select>
+                        </div>
+
+                        <div class="textarea-wrapper">
+                            <label for="medical-info">Informações médicas</label><br>
+                            <textarea name="medical-info" id="medical-info" placeholder="A criança possui alguma alergia ou necessidade especial que a escola deve estar ciente? Se sim, especifique aqui." cols="30" rows="10"></textarea></textarea>
+                        </div>
+
+                        <div class="droparea-wrapper">
+                            <input type="file" id="birth-file" name="birth-file" multiple>
+                            <img src="assets/icons/cloud-upload.svg" alt="">
+                            <p>Clique aqui para <br>selecionar arquivos</p>
+                        </div>
+                    </fieldset>
+                </form>
             </div>
         </main>
 
@@ -32,7 +67,7 @@
                 <img src="assets/logo.svg" alt="logo estrelas do amanhã">
                 <h2>Porque cada momento de <span>aprendizado</span> conta</h2>
                 <p>Inscreva seu filho em nossa escola e veja-o florecer em um ambiente acolhedor, seguro e estumulante.</p>
-            </header>
+                </header>
 
             <img src="assets/Illustration.svg" alt="ilustração de uma professora com crianças prestando atenção">
             </div>
